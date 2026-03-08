@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COME AGAIN - Restaurant Menu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #d9534f;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            font-style: italic;
+        }
+        
+        .menu-section {
+            margin-bottom: 25px;
+        }
+        
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #d9534f;
+            padding-bottom: 8px;
+            margin-top: 0;
+        }
+        
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        
+        li {
+            padding: 8px 0;
+            color: #555;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .item-name {
+            display: flex;
+            align-items: center;
+            flex: 1;
+        }
+        
+        .item-name::before {
+            content: "✓";
+            color: #d9534f;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        
+        .price {
+            color: #d9534f;
+            font-weight: bold;
+            margin-left: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>COME AGAIN</h1>
+        <p class="subtitle">Your Favorite African Cuisine</p>
+        
+        <div class="menu-section">
+            <h2>RICE DISHES</h2>
+            <ul>
+                <li><span class="item-name">Jollof Rice</span><span class="price">#5000</span></li>
+                <li><span class="item-name">Fried Rice</span><span class="price">#5000</span></li>
+                <li><span class="item-name">Coconut Rice</span><span class="price">#5000</span></li>
+                <li><span class="item-name">White Rice</span><span class="price">#5000</span></li>
+            </ul>
+        </div>
+        
+        <div class="menu-section">
+            <h2>PASTA</h2>
+            <ul>
+                <li><span class="item-name">Spaghetti</span><span class="price">#4000</span></li>
+            </ul>
+        </div>
+        
+        <div class="menu-section">
+            <h2>SWALLOWS</h2>
+            <ul>
+                <li><span class="item-name">Eba</span></li>
+                <li><span class="item-name">Fufu</span></li>
+                <li><span class="item-name">Semo</span></li>
+                <li><span class="item-name">Wheat</span></li>
+            </ul>
+        </div>
+        
+        <div class="menu-section">
+            <h2>NATIVE SOUPS</h2>
+            <ul>
+                <li><span class="item-name">Egusi Soup</span></li>
+                <li><span class="item-name">Vegetable Soup</span></li>
+                <li><span class="item-name">Ewedu Soup</span></li>
+                <li><span class="item-name">Afang Soup</span></li>
+            </ul>
+        </div>
+        
+        <div class="menu-section">
+            <h2>PEPPER SOUP</h2>
+            <p style="margin-top: 0; color: #666;">Available with:</p>
+            <ul>
+                <li><span class="item-name">Cow Meat</span></li>
+                <li><span class="item-name">Goat Meat</span></li>
+                <li><span class="item-name">Bush Meat</span></li>
+                <li><span class="item-name">Fish</span></li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
