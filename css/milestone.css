@@ -1,0 +1,45 @@
+h1 {
+    color: red;
+}
+ table, th, td, tr {
+            border: 1px solid;
+            color: green;
+        }
+        p {
+            color: blue;
+        }
+        #form p{
+            color: red;
+        }
+        label {
+            color: greenyellow;
+        }
+        h2 {
+            color: chocolate;
+            text-decoration: underline;
+            text-align: center;
+        }
+        figcaption {
+            color: blueviolet;
+        }
+        h3 {
+            color: brown;
+            text-decoration:underline;
+            text-align: center;
+        }
+        input {
+            color: red;
+        }
+        textarea {
+            color:blue;
+        }
+        select {
+            color: green;
+        }
+        button {
+            color: chocolate;
+        }
+        footer {
+            color: blue;
+            text-align: center;
+        }
