@@ -3,25 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Registration</title>
 </head>
 <body>
-    <form action="/submit" method="post">
-        <label for="name">Name:</label>
-        <input type="text" id="name" name="name"><br></br>
-
-        <label for="email">Email:</label>
-        <input type="email" id="email" name="email" placeholder="name@placeholder.com">
-        <br></br>
-
+    <h1>Create Your Account</h1>
+    <form action="/register" method="post">
+        <fieldset>
+      <legend>Personal Details</legend>
+            <label for="frame">First Name</label>
+        <input type="text" id="frame" name="frame" required><br></br>
+        <label for="frame">Last Name</label>
+        <input type="text" id="frame" name="frame" required><br></br>
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob"><br></br>
+        </fieldset>
+          
+        <fieldset>
+            <legend>Account Details</legend>
+            <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="name@placeholder.com" required><br></br>
         <label for="password">Password:</label>
-        <input type="password" id="password" name="password">
-        <br></br>
-
+        <input type="password" id="pass" name="pass" minlength="8" required><br></br>
         <label for="tel">phone number</label>
-        <input type="tel" id="tel" name="tel" placeholder="+2347828292" maxlength="11">
-        <br></br>
-        <input type="submit" value="Submit">
+        <input type="tel" id="tel" name="tel" placeholder="+2347828292" maxlength="11"><br></br>
+        <label for="course">Course</label>
+        <select  id="course" name="course">
+            <optgroup label="Frontend">Frontend Development
+            <option value="html">HTML Fundamentals</option>
+            <option value="css">CSS Styling</option>
+            <option value="js">JavaScript</option>
+            </optgroup>
+        
+        <optgroup label="Backend">Backend Development
+        <option value="php">PHP</option>
+        <option value="python">Python</option>
+        <option value="node">Node.js</option>
+        </optgroup>
+        </select><br></br>
+        </fieldset>
+        <label>
+            <input type="checkbox" name="agree" required>
+            I agree to Terms and Conditions
+            </label><br>
+        <button type="submit">Create Account</button>
+        <button type="reseVt">Clear</button>
     </form>
 </body>
 </html>
